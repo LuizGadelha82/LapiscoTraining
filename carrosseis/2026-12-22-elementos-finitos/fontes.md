@@ -22,4 +22,4 @@
 | NASA | [Artemis SLS Structural Testing Campaign](https://www.nasa.gov/centers-and-facilities/marshall/nasa-completes-artemis-space-launch-system-structural-testing-campaign/) | Slide 10: tanque de oxigênio líquido falhou na solda, como previsto (24/06/2020) |
 | NASA / David Olive | [Engineers Break SLS Rocket Propellant Tank On Purpose](https://images.nasa.gov/details/MSFC_2020_XP_SLS_P_%20005_PD002-Test-Case-LOX_TTF-4697_2) | Foto do slide 10. Não sugere endosso da NASA |
 
-**Cálculo próprio.** Todos os demais visuais vêm de `fonte/modelo.py` (gmsh + scikit-fem) e `fonte/cena.py` (PyVista). E = 210 GPa e ν = 0,3 são os valores nominais usuais para aço estrutural (EN 1993-1-1), citados de conhecimento técnico, sem consulta à norma nesta pesquisa.
+**Cálculo próprio.** Todos os demais visuais vêm de `fonte/modelo.py` (gmsh + scikit-fem) e são desenhados por `fonte/soft.py` (PyVista) e `fonte/foto.py` (Mitsuba). E = 210 GPa e ν = 0,3 são os valores nominais usuais para aço estrutural (EN 1993-1-1), citados de conhecimento técnico, sem consulta à norma nesta pesquisa.

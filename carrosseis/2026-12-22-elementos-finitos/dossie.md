@@ -26,7 +26,7 @@ Suporte em L, 100 mm de largura, abas de 120 mm, espessura de 10 mm. Quatro furo
 - Canto vivo: 57 → 97 → 134 MPa a cada refino. Não converge, como esperado de uma singularidade.
 - Ordem de grandeza: a flexão simples dá 1.000 N × 80 mm ÷ (100 × 10² ÷ 6) = 48 MPa. O pico acima disso é compatível com concentração no canto.
 
-Esses números não aparecem como resultado nos slides e não servem para dimensionar nada. O aperto dos parafusos e o atrito não foram modelados.
+Nos slides, esses valores aparecem marcados como caso hipotético. Não servem para dimensionar nada. O aperto dos parafusos e o atrito não foram modelados.
 
 ## 2. Conceitos fundamentais
 
@@ -48,75 +48,75 @@ Esses números não aparecem como resultado nos slides e não servem para dimens
 
 Tensão visual (1) → dúvida (2) → a peça vira geometria (3), malha (4) e problema físico (5) → cálculo (6) → leitura correta (7 e 8) → decisão de projeto (9) → limites e ensaio (10) → conclusão (11).
 
-Nos slides 3, 4, 5 e 7 o suporte fica exatamente no mesmo lugar. Ao deslizar, ele parece mudar de estado na tela do software.
+**Versão 2.** O componente é o mesmo, mas cada slide tem cena, ângulo, cor de fundo e tipo de imagem próprios. Os resultados usam a escala azul → vermelho, a legenda e os marcadores comuns nos programas de simulação. A interface é genérica: não é captura de tela nem imita uma marca.
 
 ## 4 a 7. Slides: texto definitivo, explicação, composição e imagem
 
 ### 1. Capa
 **Texto:** Como um computador consegue prever onde uma peça vai quebrar?
 **Explicação:** O título é a pergunta popular. O carrossel a corrige: o cálculo aponta regiões críticas, não decreta a quebra.
-**Composição:** Título branco sobre preto no alto. Close do mapa de tensões sangrando nas bordas, com a faixa magenta na diagonal.
-**Imagem:** Cálculo próprio.
+**Composição:** Metade da peça é aço, metade é mapa de tensão, sobre fundo escuro.
+**Imagem:** Render próprio (Mitsuba) com as tensões calculadas.
 
 ### 2. O problema
-**Texto:** Parece robusta. Aço de 10 mm, quatro parafusos. Mesmo assim, a carga castiga mais uma faixa estreita. Como achá-la antes de fabricar?
-**Explicação:** A espessura engana porque a tensão não se distribui por igual: a flexão cresce em direção ao apoio e o canto concentra.
-**Composição:** Peça vista quase de frente, cortada no alto. Título grande embaixo.
-**Imagem:** Modelo próprio. Alternativa: foto de um suporte real seu (prompt A).
+**Texto:** Parece robusta. Aço de 10 mm e quatro parafusos seguram cerca de 100 kg. Onde ela sofre mais? E como saber antes de fabricar?
+**Explicação:** 1.000 N equivalem ao peso de cerca de 100 kg. O cilindro foi modelado com 160 mm de diâmetro e 633 mm de altura, o que em aço (7.850 kg/m³) dá 100 kg.
+**Composição:** Suporte montado numa parede amarela, com o peso pendurado.
+**Imagem:** Render próprio. É uma cena ilustrativa, não uma fotografia (alternativa: prompt A).
 
 ### 3. Modelo digital
-**Texto:** Primeiro, a geometria. O CAD descreve faces, furos e raios com medidas exatas. O cálculo só enxerga o que foi desenhado. *(raio 3 mm; 120 mm)*
+**Texto:** Primeiro, a geometria. O CAD guarda cada medida: faces, furos e raios. O cálculo só enxerga o que foi desenhado. *(cotas 100, 120 e R3, em mm)*
 **Explicação:** Omitir o raio do canto muda o resultado justamente onde ele mais importa.
-**Composição:** Peça inteira em cinza, uma cota e uma chamada para o raio.
-**Imagem:** Modelo próprio.
+**Composição:** Desenho técnico branco sobre azul, com três vistas no 1º diedro.
+**Imagem:** Desenho próprio, em escala. Para fabricar faltariam cotas de furos e espessura.
 
 ### 4. Malha
-**Texto:** A peça vira malha. São cerca de 38 mil pedaços simples, os elementos, ligados por pontos, os nós.
-**Explicação:** São 37.758 tetraedros. A malha é mais fina no canto e nos furos. Mais elementos não corrigem dados ruins.
-**Composição:** Metade sólida, metade em malha. O detalhe ampliado marca um elemento e seus nós.
-**Imagem:** Malha real do cálculo. O triângulo marcado é a face visível de um tetraedro.
+**Texto:** A peça vira malha. Milhares de pedaços simples, os elementos, unidos nos cantos por pontos, os nós. O programa junta todos em um só sistema.
+**Explicação:** Cada tetraedro usado também tem nós no meio das arestas. A malha é mais fina no canto e nos furos.
+**Composição:** A peça se desfaz em tetraedros na direção da ponta.
+**Imagem:** Elementos da malha mais grossa do estudo, afastados e com parte deles omitida para leitura.
 
 ### 5. Condições de contorno
-**Texto:** O engenheiro diz como ela será usada. Apoio: furos presos e costas na parede. Força: 1.000 N para baixo. Material: aço, com sua rigidez. Caso hipotético.
+**Texto:** Agora, como ela será usada. Apoio: furos presos e costas na parede. Força: 1.000 N. Material: aço estrutural. Caso hipotético.
 **Explicação:** É a etapa que mais depende de julgamento. O programa aceita um apoio irreal sem reclamar.
-**Composição:** Círculos nos apoios, seta no ponto de carga, lista de três itens à direita.
-**Imagem:** Modelo próprio. A seta representa uma força distribuída em torno do furo.
+**Composição:** Área de trabalho de um programa de simulação: cones verdes nos apoios, setas magenta na carga, eixos X, Y e Z.
+**Imagem:** Modelo próprio.
 
 ### 6. Cálculo das tensões
-**Texto:** Da força à tensão. K u = F (rigidez, deslocamentos, forças). O programa resolve o deslocamento de cada nó. Dele saem as deformações e, delas, as tensões. Von Mises resume as tensões de um ponto em um só valor, comparável ao limite de escoamento em metais dúcteis.
-**Explicação:** Dúctil é o metal que se deforma bastante antes de romper. Para materiais frágeis usam-se outros critérios.
-**Composição:** Equação como imagem, sobre preto. O canto da peça aparece na base.
-**Imagem:** Tipografia e cálculo próprio.
+**Texto:** Da força à tensão. K u = F (rigidez × deslocamento = força). O programa descobre quanto cada nó se move. Disso saem as deformações e, delas, as tensões. Von Mises junta as tensões de cada ponto em um só valor, comparável ao limite de escoamento de metais dúcteis, os que deformam bastante antes de romper.
+**Explicação:** No corte, o meio da chapa fica azul e as duas faces mais claras: é a flexão, que tensiona mais as superfícies. Para materiais frágeis usam-se outros critérios.
+**Composição:** Corte ampliado do canto, que serve de moldura para o título.
+**Imagem:** Von Mises calculada no plano médio da peça.
 
 ### 7. Onde a peça mais sofre
-**Texto:** Tensão alta ainda não é ruptura. Concentração: pico local onde a forma muda. Tensão elevada: valor perto do limite do material. Falha: ele escoa, trinca ou rompe. *(pico no canto interno)*
-**Explicação:** Concentração pode existir com tensão baixa. Em material dúctil sob carga estática, um escoamento local pode ser tolerado; sob carga repetida, o mesmo ponto pode iniciar uma trinca.
-**Composição:** Mesma posição do slide 5, agora com o mapa e a escala de cor.
-**Imagem:** Tensão de von Mises calculada.
+**Texto:** Vermelho não é ruptura. Concentração: pico local onde a forma muda. Tensão alta: valor perto do limite do material. Falha: ele escoa, trinca ou rompe. *(Tensão de von Mises, MPa; máx 72; caso hipotético)*
+**Explicação:** O vermelho marca só o maior valor daquele mapa. Um pico de 1 MPa também sairia vermelho. A pergunta certa é quanto ele vale em relação ao limite do material. Fator de segurança = limite ÷ tensão calculada.
+**Composição:** Tela de resultado, com legenda, marcador de máximo e eixos.
+**Imagem:** Tensão de von Mises calculada, com a malha usada.
 
 ### 8. Deslocamento e deformação
-**Texto:** A ponta desce, o canto sofre. Deslocamento é quanto cada ponto anda. Deformação é quanto o material estica ou encolhe. Aqui, o cinza escuro marca quem mais andou. Movimento ampliado 100 vezes.
-**Explicação:** A ponta anda mais e quase não sofre tensão. O canto anda pouco e concentra o esforço. Por isso o mapa usa cinza, e não magenta.
-**Composição:** Vista lateral. O contorno fino mostra a peça sem carga.
-**Imagem:** Deslocamento calculado, com escala.
+**Texto:** A ponta desce, o canto sofre. Deslocamento é quanto um ponto anda. Deformação é quanto o material estica ou encolhe. Aqui a cor mostra só o deslocamento. A ponta desceu 0,20 mm, ampliados 150 vezes na imagem.
+**Explicação:** A ponta anda mais e quase não sofre tensão. O canto anda pouco e concentra o esforço.
+**Composição:** Perfil da peça em quatro momentos sobrepostos, sobre branco, com escala em mm.
+**Imagem:** Deslocamento calculado.
 
 ### 9. Melhorar o projeto
-**Texto:** Canto suave, pico menor. Só o raio mudou. Espessura, nervuras e material também alteram o resultado, e às vezes levam o pico para outro lugar. Por isso cada versão é recalculada. *(raio 3 mm; raio 12 mm; mesma escala de cores)*
-**Explicação:** Trocar por um aço mais resistente quase não muda a tensão elástica; muda o limite com que ela é comparada.
-**Composição:** Dois recortes empilhados, mesma câmera, carga e escala.
-**Imagem:** Dois cálculos próprios, sem porcentagem no slide.
+**Texto:** Mudar, recalcular, comparar. Raio 3 mm: pico de 72 MPa. Raio 12 mm: pico de 47 MPa. Raio 12 mm e nervura: o pico muda de lugar. Mesma carga e mesma escala de cor, em caso hipotético. Mudar espessura ou material também exige novo cálculo.
+**Explicação:** Com raio de 12 mm, o canto cai para cerca de 45 MPa e o maior valor da peça (47 MPa) passa para a borda de um furo. Com a nervura, vai para a ponta dela, um canto vivo cujo valor depende da malha; por isso não há número. Um aço mais resistente aumenta o limite, mas quase não muda a tensão elástica.
+**Composição:** Três faixas horizontais, uma por versão.
+**Imagem:** Três cálculos próprios.
 
 ### 10. Limitações
-**Texto:** O modelo presta contas ao ensaio. Em 2020, a NASA rompeu este tanque de propósito. Ele falhou na solda, como os engenheiros previam. Dados, apoios ou malha ruins geram um mapa bonito e errado. Fadiga, flambagem e fratura pedem análises próprias.
+**Texto:** Na vida real, o ensaio decide. Em 2020, a NASA rompeu este tanque de propósito. Ele falhou na solda, como os engenheiros previam. Dados, apoios ou malha ruins geram um mapa bonito e errado. Fadiga, flambagem e fratura pedem análises próprias.
 **Explicação:** A simulação produz uma previsão; o ensaio mede. Quando os dois concordam, o modelo ganha confiança naquela faixa de uso.
-**Composição:** Única fotografia, no alto, com texto sobre preto.
+**Composição:** Fotografia ocupando o slide, com texto sobre a base escura.
 **Imagem:** Foto NASA/David Olive.
 
 ### 11. Encerramento
-**Texto:** Errar na tela custa menos. A simulação não garante que a peça resiste. Ela mostra onde olhar antes de fabricar. Que peça você colocaria neste teste? Salve e envie a quem projeta.
+**Texto:** Errar na tela custa menos. A simulação não garante que a peça resiste. Mostra onde olhar antes de fabricar. Que peça você colocaria neste teste? Salve e envie a quem projeta.
 **Explicação:** O ganho é comparar opções cedo e chegar ao ensaio com perguntas melhores.
-**Composição:** Fundo magenta, peça melhorada espelhada.
-**Imagem:** Modelo próprio, raio 12 mm.
+**Composição:** A versão com nervura, em aço, sobre fundo vermelho.
+**Imagem:** Render próprio.
 
 ### Fotografias reais sugeridas
 - **Usada:** [ruptura do tanque do SLS](https://images.nasa.gov/details/MSFC_2020_XP_SLS_P_%20005_PD002-Test-Case-LOX_TTF-4697_2).
@@ -141,7 +141,7 @@ Em `fontes.md`, com link e uso de cada uma.
 |---|---|
 | Conceitos físicos e MEF corretos? | Sim; conferidos também pelas verificações do cálculo |
 | Von Mises adequado? | Sim; ligado ao escoamento de dúcteis, não à ruptura |
-| Tensão e deslocamento separados? | Sim; cores e slides diferentes |
+| Tensão e deslocamento separados? | Sim; slides, vistas e legendas diferentes |
 | Números inventados? | Não. Dados de entrada marcados como hipotéticos; o restante foi calculado |
 | Limitações apresentadas? | Sim; slides 7, 10 e 11 |
 | Ponto fraco | Fontes lidas por resumos de busca; falta abrir as páginas |
