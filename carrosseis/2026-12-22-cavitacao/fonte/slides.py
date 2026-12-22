@@ -10,11 +10,11 @@ s4=f'''<section class=slide><svg width=1080 height=1350><path d="{tempo(600,90,1
 b='fill="%s" stroke="none"'%I
 s5=f'''<section class=slide><svg width=1080 height=1350><rect x=850 y=0 width=230 height=1350 fill="{I}"/>
 <g fill="none" stroke="{I}" stroke-width=7>
-<circle cx=718 cy=530 r=119 />
+<circle cx=718 cy=568 r=119 />
 <path transform="translate(840 840) scale(.85) translate(-840 -830)" d="M832 830C832 915 775 960 700 955C625 950 590 905 612 868C625 846 625 814 612 792C590 755 625 710 700 705C775 700 832 745 832 830Z"/>
 <path transform="translate(840 1140) scale(.85) translate(-840 -1130)" d="M838 1130C838 1205 790 1240 725 1236C655 1232 630 1190 662 1165C690 1146 770 1140 838 1138M838 1122C770 1120 690 1114 662 1095C630 1070 655 1028 725 1024C790 1020 838 1055 838 1130"/></g>
 <path d="M545 1125C640 1125 760 1133 850 1135V1145C760 1147 640 1155 545 1155Z" fill="{D}"/></svg>
-<h2 style="left:72px;top:84px;font-size:112px">Perto do metal,<br>a bolha<br>implode torta</h2>
+<h2 style="left:72px;top:84px;font-size:106px">Perto do metal,<br>a bolha<br>implode torta</h2>
 <p style="left:72px;top:770px;width:440px">A parede atrapalha a água de um lado. O lado oposto afunda primeiro.</p><p style="left:72px;top:1060px;width:390px">O jato atravessa a bolha e bate no metal.</p>
 <p class=l style="left:72px;top:1234px">Esquemático, sem escala</p><p class=l style="left:900px;top:1234px;color:var(--p)">metal</p></section>'''
 s7=f'''<section class=slide><svg width=1080 height=1350>
