@@ -144,4 +144,4 @@ Em `fontes.md`, com link e uso de cada uma.
 | Tensão e deslocamento separados? | Sim; slides, vistas e legendas diferentes |
 | Números inventados? | Não. Dados de entrada marcados como hipotéticos; o restante foi calculado |
 | Limitações apresentadas? | Sim; slides 7, 10 e 11 |
-| Ponto fraco | Fontes lidas por resumos de busca; falta abrir as páginas |
+| Ponto fraco | Fontes lidas por resumos de busca, exceto a página da NASA, conferida pelo autor do perfil |

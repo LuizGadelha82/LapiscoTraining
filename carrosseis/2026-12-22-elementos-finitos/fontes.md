@@ -1,6 +1,6 @@
 # Referências
 
-**Como foram verificadas.** A existência e o conteúdo usado vieram dos resultados de busca (resumos das páginas). A rede desta sessão bloqueia estes sites, então as páginas **não foram abertas diretamente**. Abra os links antes de citá-los em trabalho formal. A exceção é a foto da NASA: arquivo e descrição foram obtidos na API de imagens da NASA.
+**Como foram verificadas.** A existência e o conteúdo usado vieram dos resultados de busca (resumos das páginas). A rede desta sessão bloqueia estes sites, então as páginas **não foram abertas diretamente**. Abra os links antes de citá-los em trabalho formal. As exceções são a página da NASA sobre o ensaio, conferida pelo autor do perfil, e a foto da NASA: arquivo e descrição foram obtidos na API de imagens da NASA.
 
 | Instituição / autor | Título e link | O que foi usado |
 |---|---|---|
@@ -19,7 +19,7 @@
 | IIT Kharagpur | [Static Failure (PDF)](https://facweb.iitkgp.ac.in/~jeevanjyoti/teaching/dome/2025/notes/static_failure.pdf) | Dúctil × frágil; escoamento local |
 | NASA | [Fracture Control 101 (PDF)](https://ntrs.nasa.gov/api/citations/20210017300/downloads/Fracture%20Control%20101_v8%20-%20public%20information.pptx.pdf) | Fratura e fadiga como avaliações próprias |
 | ASME | [V&V 10](https://webstore.ansi.org/standards/asme/asme102019r2025) | Existência de um padrão de verificação e validação; só o escopo foi confirmado |
-| NASA | [Artemis SLS Structural Testing Campaign](https://www.nasa.gov/centers-and-facilities/marshall/nasa-completes-artemis-space-launch-system-structural-testing-campaign/) | Slide 10: tanque de oxigênio líquido falhou na solda, como previsto (24/06/2020) |
+| NASA | [Artemis SLS Structural Testing Campaign](https://www.nasa.gov/centers-and-facilities/marshall/nasa-completes-artemis-space-launch-system-structural-testing-campaign/) | Slide 10: tanque de oxigênio líquido falhou na solda, como previsto (24/06/2020). **Página conferida pelo autor do perfil** |
 | NASA / David Olive | [Engineers Break SLS Rocket Propellant Tank On Purpose](https://images.nasa.gov/details/MSFC_2020_XP_SLS_P_%20005_PD002-Test-Case-LOX_TTF-4697_2) | Foto do slide 10. Não sugere endosso da NASA |
 
 **Cálculo próprio.** Todos os demais visuais vêm de `fonte/modelo.py` (gmsh + scikit-fem) e são desenhados por `fonte/soft.py` (PyVista) e `fonte/foto.py` (Mitsuba). E = 210 GPa e ν = 0,3 são os valores nominais usuais para aço estrutural (EN 1993-1-1), citados de conhecimento técnico, sem consulta à norma nesta pesquisa.
