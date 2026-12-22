@@ -1,0 +1,17 @@
+Água limpa, sem areia e sem produto químico, consegue abrir crateras no rotor de uma turbina. O nome disso é cavitação.
+
+O processo tem quatro etapas:
+1. A água acelera ao contornar a pá e a pressão local cai.
+2. Se ela chega à pressão de vapor (2,34 kPa a 20 °C), formam-se bolhas de vapor sem que a água esquente.
+3. As bolhas são levadas para uma região de pressão maior e implodem.
+4. Perto do metal a implosão é assimétrica: jatos e ondas de choque golpeiam a superfície, repetidamente, até ela perder material.
+
+Por isso soldar resolve o buraco, mas não a causa. A causa se trata no projeto e na operação: cota de instalação do rotor, perfil das pás e faixa de carga.
+
+Sobre os números: os 92 µs vêm do modelo de Rayleigh, que supõe bolha esférica e vazia, longe de paredes, com 1 atm ao redor. Numa turbina real, tamanho e pressão variam.
+
+Na sua usina ou bancada, como a cavitação foi percebida primeiro: ruído, vibração ou queda de rendimento?
+
+Foto: hélice cavitando em túnel de água, U.S. Navy, domínio público (via Wikimedia Commons).
+
+#cavitação #turbinafrancis #hidrelétrica #máquinasdefluxo #mecânicadosfluidos #engenhariamecânica

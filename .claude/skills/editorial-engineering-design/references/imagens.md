@@ -10,6 +10,10 @@
 Busque pelo nome técnico, também em inglês: `Francis turbine runner`, não `energy industry`. Prefira
 manutenção, desgaste, montagem e escala humana ao "engenheiro de capacete sorrindo".
 
+O Wikimedia pode recusar downloads automáticos (erro 429) por limite ou por falta de identificação com contato.
+Respeite o prazo informado e use as miniaturas em tamanho padrão. Não simule um navegador nem envie dados do
+usuário sem autorização: peça que ele baixe a foto pela página e a envie.
+
 Se a rede bloquear os acervos, use a ferramenta do ambiente para pedir a liberação do domínio, ou entregue ao
 usuário uma lista objetiva: assunto, enquadramento, termo de busca e em que slide entra.
 
