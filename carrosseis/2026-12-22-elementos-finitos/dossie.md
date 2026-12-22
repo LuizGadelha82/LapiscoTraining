@@ -17,7 +17,7 @@ Suporte em L, 100 mm de largura, abas de 120 mm, espessura de 10 mm. Quatro furo
 | Versão | Pico de von Mises no canto | Flecha na ponta |
 |---|---|---|
 | Raio 3 mm | cerca de 72 MPa | 0,20 mm |
-| Raio 12 mm | cerca de 45 MPa | 0,16 mm |
+| Raio 12 mm | cerca de 46 MPa | 0,16 mm |
 | Raio 12 mm + nervura central (não aparece no carrossel) | cerca de 5 MPa; o pico, perto de 40 MPa, passa para a ponta da nervura | 0,03 mm |
 
 **Verificações**
@@ -71,13 +71,13 @@ Tensão visual (1) → dúvida (2) → a peça vira geometria (3), malha (4) e p
 **Imagem:** Desenho próprio, em escala. Para fabricar faltariam cotas de furos e espessura.
 
 ### 4. Malha
-**Texto:** A peça vira malha. Milhares de pedaços simples, os elementos, unidos nos cantos por pontos, os nós. O programa junta todos em um só sistema.
+**Texto:** A peça vira malha. Milhares de pedaços simples, os elementos, ligados por pontos, os nós. O programa junta todos em um só sistema de equações.
 **Explicação:** Cada tetraedro usado também tem nós no meio das arestas. A malha é mais fina no canto e nos furos.
 **Composição:** A peça se desfaz em tetraedros na direção da ponta.
 **Imagem:** Elementos da malha mais grossa do estudo, afastados e com parte deles omitida para leitura.
 
 ### 5. Condições de contorno
-**Texto:** Agora, como ela será usada. Apoio: furos presos e costas na parede. Força: 1.000 N. Material: aço estrutural. Caso hipotético.
+**Texto:** Agora, como ela será usada. Apoio: furos presos e costas na parede. Força: 1.000 N no total. Material: aço estrutural. Caso hipotético.
 **Explicação:** É a etapa que mais depende de julgamento. O programa aceita um apoio irreal sem reclamar.
 **Composição:** Área de trabalho de um programa de simulação: cones verdes nos apoios, setas magenta na carga, eixos X, Y e Z.
 **Imagem:** Modelo próprio.
@@ -89,25 +89,25 @@ Tensão visual (1) → dúvida (2) → a peça vira geometria (3), malha (4) e p
 **Imagem:** Von Mises calculada no plano médio da peça.
 
 ### 7. Onde a peça mais sofre
-**Texto:** Vermelho não é ruptura. Concentração: pico local onde a forma muda. Tensão alta: valor perto do limite do material. Falha: ele escoa, trinca ou rompe. *(Tensão de von Mises, MPa; máx 72; caso hipotético)*
+**Texto:** Vermelho não é ruptura. Concentração: pico local onde a forma muda. Tensão alta: valor perto do limite do material. Falha: a peça escoa, trinca ou rompe. *(Tensão de von Mises, MPa; máx 72; caso hipotético)*
 **Explicação:** O vermelho marca só o maior valor daquele mapa. Um pico de 1 MPa também sairia vermelho. A pergunta certa é quanto ele vale em relação ao limite do material. Fator de segurança = limite ÷ tensão calculada.
 **Composição:** Tela de resultado, com legenda, marcador de máximo e eixos.
 **Imagem:** Tensão de von Mises calculada, com a malha usada.
 
 ### 8. Deslocamento e deformação
-**Texto:** A ponta desce, o canto sofre. Deslocamento é quanto um ponto anda. Deformação é quanto o material estica ou encolhe. Aqui a cor mostra só o deslocamento. A ponta desceu 0,20 mm, ampliados 150 vezes na imagem.
+**Texto:** A ponta desce, o canto sofre. Deslocamento é quanto um ponto anda. Deformação é quanto o material estica, encolhe ou distorce, em proporção ao seu tamanho. Aqui a cor mostra só o deslocamento. A ponta desceu 0,20 mm, ampliados 150 vezes na imagem.
 **Explicação:** A ponta anda mais e quase não sofre tensão. O canto anda pouco e concentra o esforço.
 **Composição:** Perfil da peça em quatro momentos sobrepostos, sobre branco, com escala em mm.
 **Imagem:** Deslocamento calculado.
 
 ### 9. Melhorar o projeto
-**Texto:** Mudar, recalcular, comparar. Raio 3 mm: pico de 72 MPa. Raio 12 mm: pico de 47 MPa. Raio 12 mm e nervura: o pico muda de lugar. Mesma carga e mesma escala de cor, em caso hipotético. Mudar espessura ou material também exige novo cálculo.
-**Explicação:** Com raio de 12 mm, o canto cai para cerca de 45 MPa e o maior valor da peça (47 MPa) passa para a borda de um furo. Com a nervura, vai para a ponta dela, um canto vivo cujo valor depende da malha; por isso não há número. Um aço mais resistente aumenta o limite, mas quase não muda a tensão elástica.
+**Texto:** Mudar, recalcular, comparar. Raio 3 mm: 72 MPa no canto. Raio 12 mm: 46 MPa no canto. Raio 12 mm e nervura: o pico muda de lugar. Mesma carga e mesma escala de cor, em caso hipotético. Mudar espessura ou material também exige nova verificação.
+**Explicação:** Com raio de 12 mm, o canto cai para 46 MPa e praticamente empata com a borda de um furo (47 MPa, valor influenciado pelo apoio rígido adotado ali). Com a nervura, vai para a ponta dela, um canto vivo cujo valor depende da malha; por isso não há número. Um aço mais resistente aumenta o limite, mas quase não muda a tensão elástica.
 **Composição:** Três faixas horizontais, uma por versão.
 **Imagem:** Três cálculos próprios.
 
 ### 10. Limitações
-**Texto:** Na vida real, o ensaio decide. Em 2020, a NASA rompeu este tanque de propósito. Ele falhou na solda, como os engenheiros previam. Dados, apoios ou malha ruins geram um mapa bonito e errado. Fadiga, flambagem e fratura pedem análises próprias.
+**Texto:** Na vida real, o ensaio confere. Em 2020, a NASA rompeu de propósito este tanque de teste. A falha foi na solda, como previsto. Dados, apoios ou malha ruins geram um mapa bonito e errado. Fadiga, flambagem e fratura pedem análises próprias.
 **Explicação:** A simulação produz uma previsão; o ensaio mede. Quando os dois concordam, o modelo ganha confiança naquela faixa de uso.
 **Composição:** Fotografia ocupando o slide, com texto sobre a base escura.
 **Imagem:** Foto NASA/David Olive.

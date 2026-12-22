@@ -4,7 +4,7 @@ O Método dos Elementos Finitos (MEF) divide a geometria em milhares de pedaços
 
 No suporte deste carrossel, a região crítica apareceu no canto interno. Aumentar o raio desse canto reduziu o pico. O modelo é um caso hipotético, calculado por nós, e os mapas vêm desse cálculo, não de ilustração.
 
-Um mapa colorido não é um veredito. Para dizer se a peça falha, é preciso comparar a tensão com o limite do material, considerar um fator de segurança (a folga entre os dois) e perguntar o que a análise estática deixou de fora: fadiga, flambagem, trincas. Depois, validar com ensaio.
+Um mapa colorido não é um veredito. Para dizer se a peça falha, é preciso comparar a tensão com o limite do material, considerar um fator de segurança (quantas vezes o limite supera a tensão calculada) e perguntar o que a análise estática deixou de fora: fadiga, flambagem, trincas. Depois, validar com ensaio.
 
 Que peça você colocaria neste teste?
 
